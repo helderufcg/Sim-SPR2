@@ -233,9 +233,9 @@ class MainWindow(QWidget, Ui_Widget):
 
     def spr_selected(self):
         self.Stacked_windows.setCurrentWidget(self.coupling_window)
-        self.fiber_btn.setEnabled(True)
+        self.fiber_btn.setEnabled(False)
         self.fiber_btn.setStyleSheet("QPushButton{ background-color: rgb(255, 255, 255);\n"
-                                     "border-color: rgb(31, 78, 121);\n"
+                                     "border-color: #606060;\n"
                                      "border-radius: 30px;\n"
                                      "border-style: outset;\n"
                                      "border-width: 7px;\n"
