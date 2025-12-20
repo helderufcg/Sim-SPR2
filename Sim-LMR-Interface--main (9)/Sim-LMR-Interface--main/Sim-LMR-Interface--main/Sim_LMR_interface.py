@@ -610,7 +610,7 @@ class Ui_Widget(object):
 
         self.horizontalLayout_4.addItem(self.horizontalSpacer_77)
 
-        self.lmr_spr_btn = QtWidgets.QPushButton(self.frame_simulator)
+        """self.lmr_spr_btn = QtWidgets.QPushButton(self.frame_simulator)
         self.lmr_spr_btn.setObjectName(u"lmr_spr_btn")
         sizePolicy4 = QtWidgets.QSizePolicy(QtWidgets.QSizePolicy.Minimum, QtWidgets.QSizePolicy.Preferred)
         sizePolicy4.setHorizontalStretch(0)
@@ -642,7 +642,7 @@ class Ui_Widget(object):
         self.lmr_spr_btn.setIconSize(QtCore.QSize(300, 300))
 
         self.horizontalLayout_4.addWidget(self.lmr_spr_btn)
-
+"""
         self.horizontalSpacer_75 = QtWidgets.QSpacerItem(40, 20, QtWidgets.QSizePolicy.Expanding, QtWidgets.QSizePolicy.Minimum)
 
         self.horizontalLayout_4.addItem(self.horizontalSpacer_75)
@@ -4915,12 +4915,12 @@ class Ui_Widget(object):
         self.open_btn_ext.setText(_translate("Widget", u"External File Analyse ", None))
         self.exit_btn.setText(_translate("Widget", u"Exit", None))
         self.btn_home_5.setText("")
-        self.lmr_spr_btn.setText("")
+        #self.lmr_spr_btn.setText("")
         self.warning_3.setText(_translate("Widget", u"<html><head/><body><pre align=\"center\" style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><a name=\"tw-target-text-container\"/><span style=\" font-family:'monospace'; font-size: 14pt; color:#ffffff;\"> - Select a Simulator - </span></pre></body></html>", None))
         self.prev_btn_sel.setText(_translate("Widget", u" Previous", None))
         self.lmr_btn.setToolTip(_translate("Widget", u"<html><head/><body><p><span style=color:#ffffff;>Simulation considering the effect of Lossy Mode Resonance (LMR)</p></body></html>", None))
         self.spr_btn.setToolTip(_translate("Widget", u"<html><head/><body><p><span style=color:#ffffff;>Simulation considering the effect of Surface Plasmons Resonance (SPR)</p></body></html>", None))
-        self.lmr_spr_btn.setToolTip(_translate("Widget", u"<html><head/><body><p><span style=color:#ffffff;>{!}_Feature under development_{!} </p><p><span style=color:#ffffff;>Simulation considering the combined effects of LMR and SPR</p></body></html>", None))
+        #self.lmr_spr_btn.setToolTip(_translate("Widget", u"<html><head/><body><p><span style=color:#ffffff;>{!}_Feature under development_{!} </p><p><span style=color:#ffffff;>Simulation considering the combined effects of LMR and SPR</p></body></html>", None))
         self.btn_home.setText("")
         self.label_18.setText("")
         self.btn_coupling.setText(_translate(

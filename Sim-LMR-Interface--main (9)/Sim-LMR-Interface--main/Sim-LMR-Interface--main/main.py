@@ -117,7 +117,7 @@ class MainWindow(QWidget, Ui_Widget):
         # 'Select simulator' page buttons
         self.spr_btn.clicked.connect(self.spr_selected)
         self.lmr_btn.clicked.connect(self.lmr_selected)
-        self.lmr_spr_btn.clicked.connect(self.lmr_spr_selected)
+        #self.lmr_spr_btn.clicked.connect(self.lmr_spr_selected)
 
         # 'Coupling' page buttons
         self.prism_btn.clicked.connect(self.prism_btn_clicked)
